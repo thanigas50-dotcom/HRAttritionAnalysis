@@ -1,0 +1,24 @@
+SQL> SELECT 'Total Employees' AS kpi, COUNT(*) AS value FROM system.hr_attrition
+  2  UNION ALL
+  3  SELECT 'Total Attrition', SUM(CASE WHEN attrition='Yes' THEN 1 ELSE 0 END) FROM system.hr_attrition
+  4  UNION ALL
+  5  SELECT 'Attrition Rate %', ROUND(SUM(CASE WHEN attrition='Yes' THEN 1 ELSE 0 END)*100.0/COUNT(*),2) FROM system.hr_attrition
+  6  UNION ALL
+  7  SELECT 'Avg Monthly Income', ROUND(AVG(monthlyincome),2) FROM system.hr_attrition
+  8  UNION ALL
+  9  SELECT 'Avg Age', ROUND(AVG(age),1) FROM system.hr_attrition
+ 10  UNION ALL
+ 11  SELECT 'Avg Years at Company', ROUND(AVG(yearsatcompany),1) FROM system.hr_attrition;
+
+KPI                 ,     VALUE                                                                                                                                                                         
+--------------------,----------                                                                                                                                                                         
+Total Employees     ,      1470                                                                                                                                                                         
+Total Attrition     ,       237                                                                                                                                                                         
+Attrition Rate %    ,     16.12                                                                                                                                                                         
+Avg Monthly Income  ,   6502.93                                                                                                                                                                         
+Avg Age             ,      36.9                                                                                                                                                                         
+Avg Years at Company,         7                                                                                                                                                                         
+
+6 rows selected.
+
+SQL> SPOOL OFF

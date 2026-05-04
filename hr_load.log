@@ -1,0 +1,85 @@
+
+SQL*Loader: Release 10.2.0.1.0 - Production on Mon May 4 17:31:22 2026
+
+Copyright (c) 1982, 2005, Oracle.  All rights reserved.
+
+Control File:   hr_load.ctl
+Data File:      C:\Users\pk962\OneDrive\Documents\HRAttritionAnalysis\data\WA_Fn-UseC_-HR-Employee-Attrition.csv
+  Bad File:     WA_Fn-UseC_-HR-Employee-Attrition.bad
+  Discard File:  none specified
+ 
+ (Allow all discards)
+
+Number to load: ALL
+Number to skip: 1
+Errors allowed: 50
+Bind array:     64 rows, maximum of 256000 bytes
+Continuation:    none specified
+Path used:      Conventional
+
+Table SYSTEM.HR_ATTRITION, loaded from every logical record.
+Insert option in effect for this table: TRUNCATE
+TRAILING NULLCOLS option in effect
+
+   Column Name                  Position   Len  Term Encl Datatype
+------------------------------ ---------- ----- ---- ---- ---------------------
+AGE                                 FIRST     *   ,  O(") CHARACTER            
+ATTRITION                            NEXT     *   ,  O(") CHARACTER            
+BUSINESSTRAVEL                       NEXT     *   ,  O(") CHARACTER            
+DAILYRATE                            NEXT     *   ,  O(") CHARACTER            
+DEPARTMENT                           NEXT     *   ,  O(") CHARACTER            
+DISTANCEFROMHOME                     NEXT     *   ,  O(") CHARACTER            
+EDUCATION                            NEXT     *   ,  O(") CHARACTER            
+EDUCATIONFIELD                       NEXT     *   ,  O(") CHARACTER            
+EMPLOYEECOUNT                        NEXT     *   ,  O(") CHARACTER            
+  (FILLER FIELD)
+EMPLOYEENUMBER                       NEXT     *   ,  O(") CHARACTER            
+  (FILLER FIELD)
+ENVIRONMENTSATISFACTION              NEXT     *   ,  O(") CHARACTER            
+GENDER                               NEXT     *   ,  O(") CHARACTER            
+HOURLYRATE                           NEXT     *   ,  O(") CHARACTER            
+JOBINVOLVEMENT                       NEXT     *   ,  O(") CHARACTER            
+JOBLEVEL                             NEXT     *   ,  O(") CHARACTER            
+JOBROLE                              NEXT     *   ,  O(") CHARACTER            
+JOBSATISFACTION                      NEXT     *   ,  O(") CHARACTER            
+MARITALSTATUS                        NEXT     *   ,  O(") CHARACTER            
+MONTHLYINCOME                        NEXT     *   ,  O(") CHARACTER            
+MONTHLYRATE                          NEXT     *   ,  O(") CHARACTER            
+NUMCOMPANIESWORKED                   NEXT     *   ,  O(") CHARACTER            
+OVER18                               NEXT     *   ,  O(") CHARACTER            
+OVERTIME                             NEXT     *   ,  O(") CHARACTER            
+PERCENTSALARYHIKE                    NEXT     *   ,  O(") CHARACTER            
+PERFORMANCERATING                    NEXT     *   ,  O(") CHARACTER            
+RELATIONSHIPSATISFACTION             NEXT     *   ,  O(") CHARACTER            
+STANDARDHOURS                        NEXT     *   ,  O(") CHARACTER            
+STOCKOPTIONLEVEL                     NEXT     *   ,  O(") CHARACTER            
+TOTALWORKINGYEARS                    NEXT     *   ,  O(") CHARACTER            
+TRAININGTIMESLASTYEAR                NEXT     *   ,  O(") CHARACTER            
+WORKLIFEBALANCE                      NEXT     *   ,  O(") CHARACTER            
+YEARSATCOMPANY                       NEXT     *   ,  O(") CHARACTER            
+YEARSINCURRENTROLE                   NEXT     *   ,  O(") CHARACTER            
+YEARSSINCELASTPROMOTION              NEXT     *   ,  O(") CHARACTER            
+YEARSWITHCURRMANAGER                 NEXT     *   ,  O(") CHARACTER            
+
+value used for ROWS parameter changed from 64 to 30
+
+Table SYSTEM.HR_ATTRITION:
+  1470 Rows successfully loaded.
+  0 Rows not loaded due to data errors.
+  0 Rows not loaded because all WHEN clauses were failed.
+  0 Rows not loaded because all fields were null.
+
+
+Space allocated for bind array:                 255420 bytes(30 rows)
+Read   buffer bytes: 1048576
+
+Total logical records skipped:          1
+Total logical records read:          1470
+Total logical records rejected:         0
+Total logical records discarded:        0
+
+Run began on Mon May 04 17:31:22 2026
+Run ended on Mon May 04 17:31:22 2026
+
+Elapsed time was:     00:00:00.38
+CPU time was:         00:00:00.12
